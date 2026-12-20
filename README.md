@@ -2,7 +2,7 @@
 
 **Infraestructura IT, redes y ciberseguridad** · Blanes, Girona (España)
 
-Técnico informático en el sector hotelero, en un entorno multisede con FortiGate, MikroTik y Windows Server. En mi laboratorio propio diseño y monto herramientas de monitorización, automatización y auditoría de seguridad, desarrolladas con apoyo de IA y en uso diario.
+Técnico de infraestructura IT y sistemas en Evenia Hotels, en un entorno multisede con FortiGate, MikroTik y Windows Server. En mi laboratorio propio diseño y monto herramientas de monitorización, automatización y auditoría de seguridad, desarrolladas con apoyo de IA y en uso diario.
 
 🌐 **Portfolio:** [diegocardozo019.github.io/portfolio](https://diegocardozo019.github.io/portfolio/)
 💼 **LinkedIn:** [linkedin.com/in/diegocardozo019](https://www.linkedin.com/in/diegocardozo019/)
