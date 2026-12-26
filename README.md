@@ -15,8 +15,9 @@ Técnico de infraestructura IT y sistemas en Evenia Hotels, en un entorno multis
 | **AuditCore** | Plataforma de auditoría de ciberseguridad para redes de clientes: OSINT, escaneo con nmap, nuclei y OpenVAS, auditoría autenticada por SSH/WinRM, sondas WireGuard e informes PDF. |
 | **Monitor SAI** | Vigila el SAI y, si cae la luz, apaga de forma autónoma y ordenada el clúster Proxmox, el NAS y la red. Panel web y app Android propia. |
 | **Network Manager** | Panel de gestión de red conectado por API a FortiGate y MikroTik: VPN, consumo por dispositivo, conexiones en tiempo real y control del DNS. |
-| **Dashboard CISA/CVE** | Cruza NVD, CISA KEV, EPSS y FortiGuard para decidir qué parchear primero. |
+| **Dashboard CISA/CVE** | Cruza NVD, CISA KEV y EPSS para decidir qué parchear primero: mapa mundial en tiempo real, traducción propia al español con LibreTranslate, usuarios con roles, avisos al móvil y app Android. |
 | **Servidor RustDesk** | Soporte remoto propio con panel de administración e instaladores preconfigurados. |
+| **loco** (colaboración) | Tester del gestor de equipos self-hosted [loco](https://github.com/ShaNouhAr/loco) de ShaNouhAr: actualizaciones, software y control remoto de Windows y Android. Es mi herramienta oficial de soporte remoto. |
 
 ### Homelab
 
