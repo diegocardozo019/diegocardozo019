@@ -21,7 +21,7 @@ Técnico de infraestructura IT y sistemas en Evenia Hotels, en un entorno multis
 
 ### Homelab
 
-Clúster Proxmox VE de 3 nodos con Ceph · FortiGate 80E con VPN IPsec IKEv2 · MikroTik con LAN encapsulada y salida por Proton VPN · NAS Synology con Docker · DNS filtrado con NextDNS y Mullvad · ntfy y Home Assistant.
+Clúster Proxmox VE de 3 nodos · FortiGate 80E con VPN IPsec IKEv2 · MikroTik con LAN encapsulada y salida por Proton VPN · NAS Synology con Docker · DNS filtrado con NextDNS y Mullvad · ntfy y Home Assistant.
 
 ### Tecnologías
 
